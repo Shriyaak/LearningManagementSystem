@@ -1,6 +1,12 @@
 # Corporate LMS
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Shriyaak/FullStack--LearningManagementSystem/830dab165905db970b6b03dedce926c74a48f83d/LMSprj.webp" width="800"/>
+</p>
+
 This project is a **Learning Management System (LMS)** built for internal use at the company. It has a **React frontend** and a **Django backend**, and is currently running locally. The system integrates with **Microsoft authentication** and **SharePoint** for video content.
+
+
 
 ---
 
