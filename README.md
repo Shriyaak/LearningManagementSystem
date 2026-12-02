@@ -6,13 +6,13 @@
 
 # Learning Platform: React + Django with Microsoft Entra ID and SharePoint
 
-A full-stack corporate Learning Management System prototype built to centralise employee training and deliver role-specific learning content through Microsoft 365 integration.
+A full-stack corporate Learning Management System developed to centralise employee training and deliver role-specific learning content through Microsoft 365 integration.
 
 The platform organises 30 trade-specific courses, with training videos and PDF resources hosted in SharePoint and embedded directly into the application.
 
 Users authenticate using their Microsoft organisational accounts, while access to learning content is determined by their Microsoft 365 licence type (F3 for frontline engineers and E3 for office-based employees). A separate Microsoft group controls privileged content-management permissions, allowing designated employees to add, edit and delete learning resources through the frontend.
 
-**Status:** Working prototype. It ran locally only. It was not deployed, had no live users, and this repository contains sample or generic content only.
+**Status:** Working system under testing. The application was deployed to a test environment and was being tested by team members, including authentication and learning-platform functionality. It was undergoing final checks before the planned production deployment. It was not yet in production, and this repository contains sample or generic content only.
 
 ## Highlights
 
@@ -166,4 +166,6 @@ requirements.txt  Python dependencies
 
 Working with Microsoft identity and enterprise services (Entra ID, MSAL, Microsoft Graph and SharePoint), token validation and layered role-based access control, a React and Django REST architecture, and integrating a third-party content platform behind a clean API.
 
-It demonstrates how organisational identity and Microsoft 365 licence information can be used to automate learning-access decisions, while separate group-based permissions provide controlled content-management capabilities.
+The application was deployed to a test environment and used by team members for testing during the final stage of development. This project demonstrates how organisational identity and Microsoft 365 licence information can be used to automate learning-access decisions, while separate group-based permissions provide controlled content-management capabilities.
+
+The system was undergoing final checks before the intended production deployment.
